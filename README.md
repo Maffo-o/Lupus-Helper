@@ -2,7 +2,7 @@
 A simple assistant tool to help the narrator manage Lupus in Tabula games more easily. This tool is not intended to replace the physical game, but rather to assist in managing it. It uses a custom variant of Lupus rules that is commonly played with friends, rather than the standard roles.
 
 ## The application features a two-screen interface:
-### Setup Screen
+### Setup Screen 
 The first screen allows players to:
 - Enter participant names
 - Select which roles are used in the game
